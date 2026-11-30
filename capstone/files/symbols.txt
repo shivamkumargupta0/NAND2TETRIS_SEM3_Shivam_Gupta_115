@@ -1,0 +1,11 @@
+# type      name                 address
+label      MAIN                 0
+label      BLACK                8
+label      DRAW                 10
+label      ROWLOOP              18
+label      COLLOOP              26
+variable   color                16
+variable   addr                 17
+variable   rows                 18
+variable   p                    19
+variable   cols                 20
